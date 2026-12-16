@@ -1,0 +1,110 @@
+{
+ "auction": "中贸圣佳拍卖成交（2026-12-16）",
+ "house": "中贸圣佳",
+ "session": "圣佳：宋代紫鷰马钱6万 宋代騕䮍之马母钱8万",
+ "sale_date": "2026-12-16",
+ "source_url": "http://coin.shouxi.com/news/market/2026/1216/14073.html",
+ "note": "首席收藏网现场报道原文价格，落槌/含佣标注，不推算。",
+ "records": [
+  {
+   "lot_name": "宋代蹑足打马格钱",
+   "price": 44000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代蹑云打马格钱",
+   "price": 26000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代绿耳打马格钱",
+   "price": 30000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代金喙打马格钱",
+   "price": 37800,
+   "price_type": "含佣成交"
+  },
+  {
+   "lot_name": "宋代的卢打马格钱",
+   "price": 53100,
+   "price_type": "含佣成交"
+  },
+  {
+   "lot_name": "宋代桃骖打马格钱",
+   "price": 28000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代紫鷰打马格钱",
+   "price": 59000,
+   "price_type": "含佣成交"
+  },
+  {
+   "lot_name": "宋代鉃獭打马格钱",
+   "price": 10000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代的卢打马格钱",
+   "price": 9000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代绿耳打马格钱",
+   "price": 8200,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代赤冀打马格钱",
+   "price": 17000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代铜爵打马格钱",
+   "price": 10000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代渠黄打马格钱",
+   "price": 22000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代骐骥打马格钱",
+   "price": 18000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代渠黄打马格钱母钱",
+   "price": 40000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代飞春打马格钱",
+   "price": 22000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代夜行万里背奔霄打马格钱",
+   "price": 40000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代逐日而行背越影打马格钱",
+   "price": 35000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代双面白义打马格钱",
+   "price": 35000,
+   "price_type": "落槌"
+  },
+  {
+   "lot_name": "宋代騕䮍之马打马格母钱",
+   "price": 82600,
+   "price_type": "含佣成交"
+  }
+ ]
+}
