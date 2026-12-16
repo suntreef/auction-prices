@@ -6,6 +6,34 @@
    "sale_date": "2026-12-15",
    "file": "zhongmao-shengjia/2026-12-15-lidai-guquan-1.json",
    "records": 106
+  },
+  {
+   "house": "中贸圣佳",
+   "session": "圣佳：宣二北洋拾两14万 民国宝善金条62万",
+   "sale_date": "2026-12-14",
+   "file": "zhongmao-shengjia/2026-12-14-14064.json",
+   "records": 48
+  },
+  {
+   "house": "中贸圣佳",
+   "session": "圣佳：袁像共和签字128万 老江南日省289万",
+   "sale_date": "2026-12-14",
+   "file": "zhongmao-shengjia/2026-12-14-14065.json",
+   "records": 54
+  },
+  {
+   "house": "中贸圣佳",
+   "session": "圣佳：宋代紫鷰马钱6万 宋代騕䮍之马母钱8万",
+   "sale_date": "2026-12-16",
+   "file": "zhongmao-shengjia/2026-12-16-14073.json",
+   "records": 20
+  },
+  {
+   "house": "中贸圣佳",
+   "session": "圣佳：辽代续兴元宝6万 咸丰星月五十母钱7万",
+   "sale_date": "2026-12-16",
+   "file": "zhongmao-shengjia/2026-12-16-14074.json",
+   "records": 45
   }
  ]
 }
