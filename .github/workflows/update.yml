@@ -1,0 +1,24 @@
+name: 每周抓取拍卖成交
+on:
+  schedule:
+    - cron: "0 2 * * 1"  # 每周一 10:00 北京时间
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓取新场次
+        run: python3 scripts/fetch_auctions.py || true
+      - name: 有新数据才提交
+        run: |
+          git config user.name "auction-prices-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "自动抓取拍卖成交新场次 $(date +%F)"
+          git push
