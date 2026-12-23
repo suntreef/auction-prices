@@ -1,0 +1,150 @@
+{
+ "auction": "SBP拍卖成交（2026-12-15）",
+ "house": "SBP",
+ "session": "SBP：日本庆长判金6万 1977菲律宾金币20万",
+ "sale_date": "2026-12-15",
+ "source_url": "http://coin.shouxi.com/news/market/2026/1215/14070.html",
+ "note": "首席收藏网现场报道原文价格，落槌/含佣/美元标注，不推算不换汇。",
+ "records": [
+  {
+   "lot_name": "151-190年印度贵霜帝国胡毗色伽1第纳尔金币",
+   "price": 1700,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "190-230年印度贵霜帝国瓦苏德瓦一世1第纳尔金币",
+   "price": 1200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "247-267年印度贵霜帝国瓦西什卡1第纳尔金币",
+   "price": 1600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "255-310年贵霜-萨珊王朝1第纳尔金币",
+   "price": 1300,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1918-19年印度海得拉巴1阿什拉菲金币",
+   "price": 3600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1866年印度卡奇土邦100科里金币",
+   "price": 3800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1893-C年印度精制1卢比",
+   "price": 2400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1879-C年印度1/2卢比",
+   "price": 8000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1970年印度尼西亚10000盾精制金币",
+   "price": 2600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "2001年印度尼西亚50万盾",
+   "price": 7500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1601-95年日本庆长小判金",
+   "price": 8000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚1736-1818年日本元文小判金",
+   "price": 1400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1819-28年日本文政小判金",
+   "price": 1300,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1819-28年日本文政小判金",
+   "price": 1400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1819-28年日本文政小判金",
+   "price": 1400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1837-58年日本天保小判金",
+   "price": 1600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1863年日本秋田省九匁二分银判",
+   "price": 2000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "韩国五百一年五两银币",
+   "price": 2600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1947年墨西哥50比索金币",
+   "price": 3800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1957年墨西哥宪法颁布百年纪念50比索金章",
+   "price": 3800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1787年荷属东印度英属苏门答腊2柯平精制鎏金铜币",
+   "price": 6000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1945年荷属东印度尼德兰王国1/4盾金样",
+   "price": 1600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1865年菲律宾20分银币",
+   "price": 4800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1905-S年菲律宾1比索",
+   "price": 3200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "俄罗斯白鹰勋章",
+   "price": 6000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1977-81年南非金币一组4枚",
+   "price": 5500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1905-B年海峡殖民地半圆银币",
+   "price": 5000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "1989年越南500盾",
+   "price": 6000,
+   "price_type": "美元落槌"
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "auction": "SBP拍卖成交（2026-12-13）",
+ "house": "SBP",
+ "session": "SBP：台湾老公银15万 宣三壹圆反龙阳叶49万",
+ "sale_date": "2026-12-13",
+ "source_url": "http://coin.shouxi.com/news/market/2026/1213/14061.html",
+ "note": "首席收藏网现场报道原文价格，落槌/含佣/美元标注，不推算不换汇。",
+ "records": [
+  {
+   "lot_name": "四川光绪七钱二分四角龙",
+   "price": 1200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪七钱二分狭面龙",
+   "price": 1100,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续3枚PCGS-VF35四川光绪七钱二分",
+   "price": 575,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪七钱二分尖角龙",
+   "price": 300,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪七钱二分大头龙",
+   "price": 650,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS-VF25四川光绪七钱二分大头龙",
+   "price": 320,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪七钱二分阔面龙",
+   "price": 525,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS评级四川光绪七钱二分阔面龙",
+   "price": 260,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪三钱六分",
+   "price": 240,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪一钱四分四厘",
+   "price": 260,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川宣统七钱二分",
+   "price": 1600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川宣统七钱二分",
+   "price": 550,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川宣统七分二厘",
+   "price": 5500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国元年四川军政府汉字壹圆",
+   "price": 1800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS-AU53民国元年四川军政府汉字壹圆",
+   "price": 360,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续3枚PCGS-XF40民国元年四川军政府汉字壹圆",
+   "price": 240,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国元年四川军政府汉字壹圆",
+   "price": 140,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国元年四川军政府汉字壹圆大点金",
+   "price": 850,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国元年四川军政府汉字伍角",
+   "price": 675,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国元年四川军政府汉字二角",
+   "price": 1200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "大清铜币己酉川十文",
+   "price": 480,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪帝像卢比无领竖花",
+   "price": 420,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "四川光绪帝像卢比四期",
+   "price": 460,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "台湾制造光绪七分二厘",
+   "price": 1000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "台湾制造光绪三分六厘",
+   "price": 2200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国39年孙中山像台湾省壹圆铝样",
+   "price": 5500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "孙中山像百年诞辰贰仟圆金币",
+   "price": 4000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "蒋像八秩诞辰贰仟圆金币",
+   "price": 4800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国60年蒋像纪念金章",
+   "price": 2800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "蒋像九秩诞辰纪念金章",
+   "price": 2800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "蒋像九秩诞辰纪念金章",
+   "price": 2600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS-MS66民国70年蒋像纪念金章",
+   "price": 2800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "孙中山像120年诞辰纪念金章",
+   "price": 3000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国80年孙中山像1000元金币",
+   "price": 3400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "道光二年西藏道光宝藏一钱",
+   "price": 1100,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "西藏桑松果木一两狮子",
+   "price": 4100,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "西藏桑松果木狮图三两",
+   "price": 420,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "云南光绪七钱二分老龙",
+   "price": 1100,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS-AU55云南光绪七钱二分困龙",
+   "price": 1400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "唐继尧像拥护共和三钱六分侧像",
+   "price": 1100,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "唐继尧像拥护共和三钱六分侧像",
+   "price": 975,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "唐继尧像拥护共和三钱六分正像",
+   "price": 1900,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "唐继尧像拥护共和三钱六分正像",
+   "price": 775,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS-MS62富字正银一两",
+   "price": 5250,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS-MS61富字正银一两",
+   "price": 4000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "富字正银半两",
+   "price": 3600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "小鹿头正银一两",
+   "price": 2800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "户部光绪元宝五分",
+   "price": 7500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "造币总厂七钱二分",
+   "price": 6500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "丙午大清银币中字壹钱",
+   "price": 4600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "丁未大清银币贰角",
+   "price": 7500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "丁未大清银币壹角",
+   "price": 3400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "宣统年造大清银币水龙伍角",
+   "price": 2800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "宣统年造大清银币水龙壹角",
+   "price": 9000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "宣统三年大清银币壹圆",
+   "price": 6500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "宣统三年大清银币立龙贰角",
+   "price": 4600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "宣统三年大清银币立龙贰角",
+   "price": 3900,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "宣统三年大清银币立龙壹角",
+   "price": 2400,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "黎元洪像开国纪念壹圆无帽",
+   "price": 4200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "黎元洪像开国纪念壹圆",
+   "price": 3800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "孙中山像开国纪念币壹圆下五星",
+   "price": 2600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "孙中山像开国纪念币壹圆下五星",
+   "price": 2200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "孙中山像开国纪念币壹圆上五星",
+   "price": 3900,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续2枚PCGS-MS63孙中山像开国纪念贰角",
+   "price": 2600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国三年袁世凯像壹圆",
+   "price": 3000,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国三年袁世凯像壹圆",
+   "price": 1350,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国三年袁世凯像壹圆三角圆",
+   "price": 975,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国三年袁世凯像中圆",
+   "price": 4800,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国五年袁世凯像壹角",
+   "price": 280,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国八年袁世凯像壹圆",
+   "price": 1200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国八年袁世凯像壹圆",
+   "price": 1300,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国八年袁世凯像壹圆",
+   "price": 1500,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国九年袁世凯像壹圆中发",
+   "price": 850,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国九年袁世凯像壹圆精发",
+   "price": 2600,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国九年袁世凯像壹圆精发",
+   "price": 1200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国十年袁世凯像壹圆",
+   "price": 3200,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "连续3枚PCGS-MS64民国十年袁世凯像壹圆",
+   "price": 1050,
+   "price_type": "美元落槌"
+  },
+  {
+   "lot_name": "民国21年孙中山像三鸟壹圆",
+   "price": 9500,
+   "price_type": "美元落槌"
+  }
+ ]
+}

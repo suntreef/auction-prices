@@ -28,6 +28,15 @@ def parse_shouxi_article(html, url):
     for seg in re.split(r"[。；]", text):
         m = re.search(r"([\d.]+)万元落槌(?:，含佣([\d.]+)万元成交)?", seg)
         if not m:
+            m2 = re.search(r"([\d,]+)美元落槌", seg)
+            if m2:
+                price = int(m2.group(1).replace(",", ""))
+                ptype, name_part = "美元落槌", seg[:m2.start()]
+                name = name_part.split("，")[0].strip(" ，、")
+                if len(name) >= 4 and price > 0:
+                    records.append({"lot_name": name, "price": price,
+                                    "price_type": ptype})
+                continue
             m2 = re.search(r"(\d+)元落槌", seg)
             if not m2:
                 continue
@@ -45,8 +54,18 @@ def parse_shouxi_article(html, url):
     return records
 
 
-def fetch_zhongmao_shengjia():
-    """中贸圣佳：扫首席收藏网市场行情列表找圣佳古钱成交报道。"""
+HOUSE_MAP = {"圣佳": ("中贸圣佳", "zhongmao-shengjia"),
+             "SBP": ("SBP", "sbp"), "海瑞得": ("海瑞得", "heritage"),
+             "诚轩": ("北京诚轩", "chengxuan"), "泓盛": ("上海泓盛", "hongsheng"),
+             "华夏": ("华夏古泉", "huaxia"), "嘉德": ("中国嘉德", "guardian"),
+             "保利": ("北京保利", "poly"), "朵云轩": ("朵云轩", "duoyunxuan"),
+             "西泠": ("西泠印社", "xiling"), "宜和": ("宜和拍卖", "yihe"),
+             "崇源": ("上海崇源", "chongyuan"), "珍泉": ("珍泉拍卖", "zhenquan"),
+             "阿城哥": ("阿城哥", "achengge"), "钱堂": ("钱堂拍卖", "qiantang")}
+
+
+def fetch_shouxi_all_houses():
+    """首席收藏网市场行情：所有拍卖行成交报道（标题「拍卖行：…」格式）。"""
     out = []
     try:
         index_html = get("http://coin.shouxi.com/news/market/")
@@ -55,16 +74,14 @@ def fetch_zhongmao_shengjia():
         return out
     links = sorted(set(re.findall(
         r'href="(http://coin\.shouxi\.com/news/market/\d+/\d+/\d+\.html)"',
-        index_html)))
-    known = {a.get("source_url") for a in
-             json.loads((ROOT / "index.json").read_text())["auctions"]}
-    # 已有场次文件里的 source_url
+        index_html)), reverse=True)
+    known = set()
     for f in ROOT.glob("*/*.json"):
         try:
             known.add(json.loads(f.read_text()).get("source_url"))
         except Exception:
             pass
-    for url in links[:20]:
+    for url in links[:30]:
         if url in known:
             continue
         try:
@@ -72,9 +89,11 @@ def fetch_zhongmao_shengjia():
         except Exception:
             continue
         title_m = re.search(r"<title>([^<]+)</title>", html)
-        title = title_m.group(1) if title_m else ""
-        if "圣佳" not in title or "落槌" not in html:
+        title = title_m.group(1).split("-")[0].strip() if title_m else ""
+        if "落槌" not in html or "：" not in title:
             continue
+        prefix = title.split("：")[0].strip()
+        house, dirname = HOUSE_MAP.get(prefix, (prefix, "other"))
         date_m = re.search(r"/(\d{4})/(\d{2})(\d{2})/", url)
         sale_date = (f"{date_m.group(1)}-{date_m.group(2)}-{date_m.group(3)}"
                      if date_m else "")
@@ -82,16 +101,15 @@ def fetch_zhongmao_shengjia():
         if len(records) < 5:
             continue
         out.append({
-            "house": "中贸圣佳", "dir": "zhongmao-shengjia",
-            "auction": f"中贸圣佳拍卖成交（{sale_date}）",
-            "session": title.split("-")[0].strip(),
-            "sale_date": sale_date, "source_url": url,
-            "note": "首席收藏网现场报道原文价格，落槌/含佣标注，不推算。",
+            "house": house, "dir": dirname,
+            "auction": f"{house}拍卖成交（{sale_date}）",
+            "session": title, "sale_date": sale_date, "source_url": url,
+            "note": "首席收藏网现场报道原文价格，落槌/含佣/美元标注，不推算不换汇。",
             "records": records})
     return out
 
 
-FETCHERS = [fetch_zhongmao_shengjia]
+FETCHERS = [fetch_shouxi_all_houses]
 
 
 def main():
